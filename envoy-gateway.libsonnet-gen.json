@@ -1,0 +1,10 @@
+{
+  "description": "envoy-gateway jsonnet library",
+  "groups": "gateway.envoyproxy.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/envoyproxy/gateway",
+    "assets": "install.yaml",
+    "versionLimit": 4
+  }
+}
